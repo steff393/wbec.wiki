@@ -1,0 +1,11 @@
+The system will open an access point, when it can't connect to WiFi.
+
+Connect to this AP with the following settings:
+* SSID: wbec
+* Password: cebw1234
+
+Browse to IP http://192.168.4.1
+
+Select your WiFi and enter its password
+
+wbec will connect to your WiFi (--> please do a reset, in order to have a proper initialization of wbec webserver!)
