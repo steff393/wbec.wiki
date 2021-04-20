@@ -4,7 +4,7 @@ Connect to this AP with the following settings:
 * SSID: wbec
 * Password: cebw1234
 
-Browse to IP http://192.168.4.1
+Browse to IP http://192.168.4.1 (recommended browser: Chrome)
 
 Select your WiFi and enter its password
 
