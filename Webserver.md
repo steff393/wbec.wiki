@@ -9,3 +9,16 @@ Display all internal values (see readme.md)
 
 * /edit  
 Show files in the LittleFS
+
+* /cfg  
+Returns the content of cfg.json (just for testing purposes)
+
+* /resetwifi  
+Resets all WiFi credentials (mainly for testing)
+
+* /status  
+Subset of the go-eCharger API needed for openWB/EVCC, e.g.  
+`{"car":"0","err":"0","alw":"0","amp":"0","stp":"0","tmp":"0","dws":"0","ubi":"0","eto":"0","nrg":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"fwv":"40"}`
+
+* /mqtt  
+Subset of the go-eCharger API needed for openWB/EVCC, e.g. mqtt?payload=alw=1
