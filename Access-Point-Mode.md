@@ -9,3 +9,5 @@ Browse to IP http://192.168.4.1 (recommended browser: Chrome)
 Select your WiFi and enter its password
 
 wbec will connect to your WiFi (--> please do a reset, in order to have a proper initialization of wbec webserver!)
+
+The AP is sometimes unstable, especially with Android Smartphone. But with Laptop or iPhone it works fine.
