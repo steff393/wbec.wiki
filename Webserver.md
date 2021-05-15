@@ -13,6 +13,12 @@ Show files in the LittleFS
 * /cfg  
 Returns the content of cfg.json (just for testing purposes)
 
+* /delete_cfg
+Deletes the config file cfg.json. It will be re-created with default values at next reset. 
+
+* /reset
+Trigger a reset
+
 * /resetwifi  
 Resets all WiFi credentials (mainly for testing)
 
