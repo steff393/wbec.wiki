@@ -7,3 +7,5 @@ Bin files can be flashed with https://github.com/marcelstoer/nodemcu-pyflasher
 # Flashing via Web browser (available in Release > 0.2.0)
 - Open http:// ip /ota
 - Select Bin file (wbec_firmware_x.y.z.bin)
+- Click "Update" button
+- Wait few seconds, until OK message
