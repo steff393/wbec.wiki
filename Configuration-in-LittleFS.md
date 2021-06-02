@@ -16,4 +16,17 @@ Explanation of parameters:
 |char     |cfgMqttIp[16]     |IP address of MQTT broker, "" to disable MQTT|
 |uint8_t  |cfgMqttLp[WB_CNT] |Array with assignments to openWB loadpoints, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1|
 
-Changes will become effective after a reset of wbec.
+Changes will become effective **after a reset** of wbec.
+
+## Default values of firmware releases
+### 0.2.0
+`{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":3,"cfgMbDelay":100,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":"","cfgMqttLp":[]}`
+
+### 0.1.0
+`{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":3,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":""}`
+
+### 0.0.2
+`{"cfgApSsid":"wbec","cfgApPass":"cebw1234","cfgCntWb":1,"cfgMbCycleTime":10}`
+
+### 0.0.1
+`---`
