@@ -5,4 +5,5 @@ Modify cfg.json (using http:// ip /edit):
 
 
 ### Configuration in openWB:  
-<a href="https://ibb.co/3fZwYMV"><img src="https://i.ibb.co/pWFgrRN/open-WB-config.png" alt="open-WB-config" border="0"></a>
+<a href="https://ibb.co/3fZwYMV"><img src="https://i.ibb.co/pWFgrRN/open-WB-config.png" alt="open-WB-config" border="0"></a>  
+...
