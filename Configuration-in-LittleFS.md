@@ -4,11 +4,16 @@ The files can be found under http:// < ip > /edit
 ![](https://i.ibb.co/6wDWWY0/1.png)
 
 Explanation of parameters:
-`{`  
-`"cfgApSsid":"wbec",      // name of the access point, which will be opened when normal Wifi is not available`  
-`"cfgApPass":"cebw1234",  // password of this access point`  
-`"cfgCntWb":1,            // number of wallboxes on the modbus`  
-`"cfgMbCycleTime":3       // [s] wait time between the modbus communications`  
-`}`  
+|Type     |Name              |Explanation|
+|---------|------------------|-----------|  
+|char     |cfgApSsid[32]     |SSID of the initial Access Point|
+|char     |cfgApPass[63]     |Password of the initial Access Point|
+|uint8_t  |cfgCntWb          |number of connected wallboxes in the system|  
+|uint8_t  |cfgMbCycleTime    |cycle time of the modbus (in seconds)|
+|uint16_t |cfgMbDelay        |delay time of the modbus before sending new message (in milliseconds)|
+|uint16_t |cfgMbTimeout      |Reg. 257: Modbus timeout (in milliseconds)|
+|uint16_t |cfgStandby        |Reg. 258: Standby Function Control: 0 = enable standby, 4 = disable standby|
+|char     |cfgMqttIp[16]     |IP address of MQTT broker, "" to disable MQTT|
+|uint8_t  |cfgMqttLp[WB_CNT] |Array with assignments to openWB loadpoints, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1|
 
 Changes will become effective after a reset of wbec.
