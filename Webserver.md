@@ -13,10 +13,10 @@ Show files in the LittleFS
 * /cfg  
 Returns the content of cfg.json (just for testing purposes)
 
-* /delete_cfg
+* /delete_cfg  
 Deletes the config file cfg.json. It will be re-created with default values at next reset. 
 
-* /reset
+* /reset  
 Trigger a reset
 
 * /resetwifi  
@@ -28,3 +28,9 @@ Subset of the go-eCharger API needed for openWB/EVCC, e.g.
 
 * /mqtt  
 Subset of the go-eCharger API needed for openWB/EVCC, e.g. mqtt?payload=alw=1
+
+* /ota  
+Firmware update
+
+* /bootlog  
+Outputs the debug buffer (can be cleared by /bootlog_reset)
