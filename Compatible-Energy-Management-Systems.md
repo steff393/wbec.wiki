@@ -1,5 +1,10 @@
 ### List of compatible Energy Management Systems (HEMS) or Home Automation solutions
 
+* [Wallbox Steuerung](https://android.chk.digital/ecar-charger-control/)  (incl optionaler PV-Regelung)  
+Integration as simulated go-eCharger  
+Android-App ([Play Store](https://play.google.com/store/apps/details?id=com.chk.go_elocal&hl=de&gl=US))  
+Tested: Yes  
+
 * openWB (standalone)  
 Integration as MQTT load points or simulated go-eCharger
 Open-Source SW, can be executed on a Raspberry Pi  
@@ -21,17 +26,12 @@ Tested: Partly (json)
 
 * IoBroker  
 Integration via the /json interface as simulated go-eCharger (e.g. [hombach/ioBroker.go-e-charger](https://github.com/hombach/ioBroker.go-e-charger))  
-Tested: Not yet  
+Tested: ongoing  
 
 * Home Assistant  
 Integration via the /json interface as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Not yet  
-
-* Wallbox-Steuerung incl optionaler PV-Regelung  
-Integration as simulated go-eCharger  
-Android-App ([Play Store](https://play.google.com/store/apps/details?id=com.chk.go_elocal&hl=de&gl=US))  
-Tested: Not yet working, but planned 
 
 To be continued...
 Feel free to update this page, if you have the one or other system up and running
