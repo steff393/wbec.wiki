@@ -7,7 +7,7 @@ Bin files can be flashed with https://github.com/marcelstoer/nodemcu-pyflasher
 Erasing is usually not needed (and would delete the WiFi credentials).
 
 # Flashing via Web browser (available since Release 0.3.0)
-- Open http://x.x.x.x/update
+- Open http://x.x.x.x/update  (some old versions had /ota instead)
 - Select Bin file (wbec_**firmware**_x.y.z.bin --> DON'T use wbec_complete__x.y.z.bin)
 - Click "Update" button
 - Wait few seconds, until OK message
