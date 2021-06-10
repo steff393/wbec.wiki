@@ -25,12 +25,14 @@ Resets all WiFi credentials (mainly for testing)
 * /status  
 Subset of the go-eCharger API needed for openWB/EVCC, e.g.  
 `{"car":"0","err":"0","alw":"0","amp":"0","stp":"0","tmp":"0","dws":"0","ubi":"0","eto":"0","nrg":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"fwv":"40"}`
+/status?box=0 can be used to directly access a certain box (0..15); this is also used by Wallbox Steuerung App
 
 * /mqtt  
-Subset of the go-eCharger API needed for openWB/EVCC, e.g. mqtt?payload=alw=1
+Subset of the go-eCharger API needed for openWB/EVCC, e.g. mqtt?payload=alw=1  
+/mqtt?payload=alw=1&box=0 can be used to directly access a certain box (0..15); this is also used by Wallbox Steuerung App
 
-* /ota  
-Firmware update
+* /update  
+Firmware update (/ota in some test versions)
 
 * /bootlog  
 Outputs the debug buffer (can be cleared by /bootlog_reset)
