@@ -20,16 +20,21 @@ Integration as simulated go-eCharger
 Tested: Not yet  
 
 * Loxone  
-Integration via the /json interface as simulated go-eCharger  
+Integration via the /json interface or as simulated go-eCharger  
 Loxone Miniserver is needed, but no expensive Modbus Extension  
 Tested: Partly (json)  
 
 * IoBroker  
-Integration via the /json interface as simulated go-eCharger (e.g. [hombach/ioBroker.go-e-charger](https://github.com/hombach/ioBroker.go-e-charger))  
-Tested: ongoing  
+Integration via the /json interface or as simulated go-eCharger (e.g. [hombach/ioBroker.go-e-charger](https://github.com/hombach/ioBroker.go-e-charger))  
+Tested: Yes, values are displayed with adapter mentioned above (not yet tested with real car)  
 
 * Home Assistant  
-Integration via the /json interface as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
+Integration via the /json interface or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
+Open-Source SW, can be executed on a Raspberry Pi  
+Tested: Not yet  
+
+* openHAB
+Integration via the /json interface or MQTT  
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Not yet  
 
