@@ -6,7 +6,7 @@ Android-App ([Play Store](https://play.google.com/store/apps/details?id=com.chk.
 Tested: Yes  
 
 * openWB (standalone)  
-Integration as MQTT load points or simulated go-eCharger
+Integration as MQTT load points or simulated go-eCharger  
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Yes
 
