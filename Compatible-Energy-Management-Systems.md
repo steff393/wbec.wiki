@@ -35,7 +35,7 @@ Open-Source SW, can be executed on a Raspberry Pi
 Tested: Not yet  
 
 * openHAB  
-Integration via the /json interface or MQTT  
+Integration via the /json interface or MQTT or as simulated go-eCharger (e.g. [Binding](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.goecharger))  
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Not yet  
 
