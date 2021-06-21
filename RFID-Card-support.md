@@ -25,13 +25,14 @@ When a card was detected, then its ID will be shown in http://x.x.x.x/json in th
 ```
 
 ### Release
-When a card was detected and its ID is found in the file, then wbec will allow charging:  
-_Still to be defined/implemented: Which value to set? 6A? Old value?_
+When a card was detected and its ID is found in the file, then wbec will allow charging by setting the allowed current to 16A (respectively the value configured by S1, currMax):  
+_Still to be defined: Which value to set? 16A? Old value? Interaction with other systems like openWB, App, ...?_
 
 Charging is not released when:  
 - no valid card was detected
 - vehicle is not plugged within 60s
 - vehicle was unplugged (typically after charging)
+In these cases, wbec will set the allowed current to 0A.  
 
 ### Remark
 RFID needs some GPIOs, so whenever RFID is enabled (i.e. RFID.txt exists) it's no longer possible to switch GPIOs via http://x.x.x.x/gpio.  
