@@ -11,7 +11,7 @@ _HW still in clarification (waterproof housing for outside usage?)_
 da3fa326 User C  
 ```
 Only the first 8 characters are evaluated, the rest of the line is ignored (you can use it as comment, name, etc.).  
-Only the first 10 lines are evaluated.  
+Only the first 10 lines are evaluated, so only 10 cards/chips can be used.  
 The file will only be read after a **reset**!  
 
 ### Read card IDs
