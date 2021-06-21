@@ -36,3 +36,4 @@ In these cases, wbec will set the allowed current to 0A.
 
 ### Remark
 RFID needs some GPIOs, so whenever RFID is enabled (i.e. RFID.txt exists) it's no longer possible to switch GPIOs via http://x.x.x.x/gpio.  
+RFID is currently implemented only for 1 box (BusID = 1).
