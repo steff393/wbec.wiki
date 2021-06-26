@@ -22,17 +22,22 @@ Explanation of parameters:
 Changes will become effective **after a reset** of wbec.
 
 ## Default values of firmware releases
-### 0.3.0
+### 0.3.0 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.3.0/total?color=blue&style=flat-square)  
 `{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":10,"cfgMbDelay":100,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":"","cfgMqttLp":[]}`
 
-### 0.2.0
+### 0.2.0 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.2.0/total?color=blue&style=flat-square)  
 `{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":3,"cfgMbDelay":100,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":"","cfgMqttLp":[]}`
 
-### 0.1.0
+### 0.1.0 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.1.0/total?color=blue&style=flat-square)  
 `{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":3,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":""}`
 
-### 0.0.2
+### 0.0.2 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.0.2/total?color=blue&style=flat-square)  
 `{"cfgApSsid":"wbec","cfgApPass":"cebw1234","cfgCntWb":1,"cfgMbCycleTime":10}`
 
-### 0.0.1
+### 0.0.1 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.0.1/total?color=blue&style=flat-square)  
 `---`
