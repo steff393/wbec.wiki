@@ -24,10 +24,37 @@ Communcication with the powerfox API is only possible via https/TLS. This is qui
 
 Therefore the following limitations had to be applied:
 - only 1 wallbox can be supported
-- the usual http://x.x.x.x/json should not be used, as it uses much heap, which might lead to heap fragmentation (-> no big block for TLS can be reserved anymore). An alternative is http://x.x.x.x/pfox, which contains less, but still all relevant data
-- the bootlog needs to be reduced (from 5kB to 0,1kB)
+- the usual http://x.x.x.x/json should not be used, as it uses much heap, which might lead to heap fragmentation (-> no big block for TLS can be reserved anymore). An alternative is http://x.x.x.x/pfox, which contains less, but still all relevant data  
+```c++
+{
+  "box": {
+    "chgStat": 7,
+    "power": 6500,
+    "currLim": 95,
+    "resCode": "0"
+  },
+  "modbus": {
+    "millis": 235290
+  },
+  "pfox": {
+    "enabled": true,
+    "watt": -23
+  }
+}
+```
+- the bootlog needs to be reduced (from 5kB to 0,2kB)
 - other function are available but should not be used: MQTT, RFID, go-e Emulation
 
-Anyway, it's still possible that from time to time a reset of wbec will occur. This is not per se critical, because it will reboot within ~10s.
+Anyway, it's still possible that from time to time a reset of wbec will occur. This is not per se critical, because it will reboot within ~10s. Charging will simply continue during that time.
 
 It can be, that a future modification of the API by powerfox breaks the functionality.
+
+## Activation
+Set your account data in cfg.json, e.g.:  
+`"cfgFoxUser":"my@mail.com", "cfgFoxPass":"myPassword","cfgFoxDevId":"0123456789AB"`  
+--> This activates reading the power every 30s from the powerfox API  
+
+Enable the PV charging based on powerfox by:  
+`http://x.x.x.x/pfox?enable=1        (0 to disable)`  
+--> wbec will adapt now the current limit of the wallbox every 60s. 
+
