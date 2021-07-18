@@ -1,0 +1,32 @@
+_--- This function is still under development, planned for next release ---_
+
+## Introduction
+The most convenient way to support "PV Charging" wbec is via systems like openWB, EVCC, Wallbox Steuerung, etc. But all these systems require additional HW like a Raspberry Pi, which have to be configured/maintained.  
+
+Goal is to support PV charging directly with wbec.  
+
+## How does it work?
+The main information needed for PV charging is the current power feed into the net ('Einspeisung'). When this is high enough, then charging shall be started. When it's too low, or when even power is consumed from the net, then charging shall stop.  
+
+A convenient way for making the power consumption/feed available is the [powerfox poweropti](https://poweropti.powerfox.energy/).  
+
+The poweropti is simply attached to the optical interface of your power meter and delivers the consumption/feed into the cloud. Unfortunately a local solution is not possible.  
+
+wbec is able read the power via the powerfox API from the cloud and adjust the charging current based on these values.  
+So all you need for PV charging is
+* Heidelberg Wallbox Energy Control
+* wbec
+* powerfox poweropti (incl. cloud service)
+
+
+## Disadvantages / Limitations
+Communcication with the powerfox API is only possible via https/TLS. This is quite a challenge for the ESP8266 since it consumes a huge amount of the available RAM.  
+
+Therefore the following limitations had to be applied:
+- only 1 wallbox can be supported
+- the usual http://x.x.x.x/json should not be used, as it uses much heap, which might lead to heap fragmentation (-> no big block for TLS can be reserved anymore). An alternative is http://x.x.x.x/pfox, which contains less, but still all relevant data
+- the bootlog needs to be reduced (from 5kB to 0,1kB)
+- other function are available but should not be used: MQTT, RFID, go-e Emulation
+
+Anyway, it's still possible that from time to time a reset of wbec will occur. This is not per se critical, because it will reboot within ~10s.
+
