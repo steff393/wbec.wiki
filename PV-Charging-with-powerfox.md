@@ -30,3 +30,4 @@ Therefore the following limitations had to be applied:
 
 Anyway, it's still possible that from time to time a reset of wbec will occur. This is not per se critical, because it will reboot within ~10s.
 
+It can be, that a future modification of the API by powerfox breaks the functionality.
