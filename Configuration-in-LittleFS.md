@@ -3,6 +3,8 @@ Some parameters can be configured in the file cfg.json in LittleFS.
 The files can be found under http:// < ip > /edit  
 ![](https://i.ibb.co/6wDWWY0/1.png)
 
+You can also right-click on a file to delete/download it.
+
 Explanation of parameters:
 |Type     |Name              |Explanation|
 |---------|------------------|-----------|  
