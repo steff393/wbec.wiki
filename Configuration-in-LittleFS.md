@@ -15,10 +15,10 @@ Explanation of parameters:
 |uint16_t |cfgMbDelay        |delay time of the modbus before sending new message (in milliseconds)|
 |uint16_t |cfgMbTimeout      |Reg. 257: Modbus timeout (in milliseconds)|
 |uint16_t |cfgStandby        |Reg. 258: Standby Function Control: 0 = enable standby, 4 = disable standby|
-|char     |cfgMqttIp[16]     |IP address of MQTT broker, "" to disable MQTT|
+|char     |cfgMqttIp[16]     |IP address of MQTT broker, "" to disable MQTT (only IP, no port needed)|
+|uint8_t  |cfgMqttLp[WB_CNT] |Array with assignments to openWB loadpoints, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1 (mandatory for MQTT usage, e.g. [1], because it's needed for the topic name)|
 |char     |cfgMqttUser[32]   |MQTT: Username|
 |char     |cfgMqttPass[32]   |MQTT: Password|
-|uint8_t  |cfgMqttLp[WB_CNT] |Array with assignments to openWB loadpoints, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1|
 |char     |cfgNtpServer[30]  |NTP server e.g. "fritz.box" for local access, if empty: "europe.pool.ntp.org"|
 
 Changes will become effective **after a reset** of wbec.
