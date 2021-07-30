@@ -29,6 +29,10 @@ Tested: Partly (json)
 Integration via the /json interface or as simulated go-eCharger (e.g. [hombach/ioBroker.go-e-charger](https://github.com/hombach/ioBroker.go-e-charger))  
 Tested: Yes, values are displayed with adapter mentioned above (not yet tested with real car)  
 
+* Nodered Redmatic  
+Open-Source SW, can be executed on a Raspberry Pi  
+Tested: Yes  
+
 * Home Assistant  
 Integration via the /json interface or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
 Open-Source SW, can be executed on a Raspberry Pi  
