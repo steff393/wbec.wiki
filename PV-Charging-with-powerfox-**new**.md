@@ -59,3 +59,15 @@ Enable the PV charging based on powerfox by:
 `http://x.x.x.x/pfox?mode=1        (0 to disable, 1 for PV charging, 2 for Min+PV charging)`  
 --> wbec will adapt now the current limit of the wallbox every 60s. 
 
+## Parameters
+```c++
+uint8_t  cfgPvCycleTime;              // =30 PV charging: cycle time (in seconds)
+uint8_t  cfgPvLimStart;               // =61 PV charging: Target current needed for starting (in 0.1A), e.g. 61=6.1A
+uint8_t  cfgPvLimStop;                // =50 PV charging: Target current to stop charging when below (in 0.1A)
+uint8_t  cfgPvPhFactor;               // =69 PV charging: Power/Current factor, e.g. 69: 1A equals 690W at 3phases, 23: 1A equals 230W at 1phase
+uint16_t cfgPvOffset;                 // =0  PV charging: Offset for the available power calculation (in W); can be used to assure that no/less current is consumed from net
+```
+
+## Web Interface
+`http://x.x.x.x/web.html`  
+![Web Interface]("https://i.ibb.co/DtZC9tp/wbec-Web-Interface2.png")
