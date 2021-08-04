@@ -55,6 +55,7 @@ Set your account data in cfg.json, e.g.:
 --> This activates reading the power every 30s from the powerfox API  
 
 Enable the PV charging based on powerfox by:  
-`http://x.x.x.x/pfox?enabled=1        (0 to disable)`  
+`http://x.x.x.x/pfox?enabled=1        (0 to disable) --> deprecated`  
+`http://x.x.x.x/pfox?mode=1        (0 to disable, 1 for PV charging, 2 for Min+PV charging)`  
 --> wbec will adapt now the current limit of the wallbox every 60s. 
 
