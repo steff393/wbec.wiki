@@ -70,4 +70,4 @@ uint16_t cfgPvOffset;                 // =0  PV charging: Offset for the availab
 
 ## Web Interface
 `http://x.x.x.x/web.html`  
-![Web Interface]("https://i.ibb.co/DtZC9tp/wbec-Web-Interface2.png")
+![Web Interface]("https://i.ibb.co/nbNfR6j/3.jpg")
