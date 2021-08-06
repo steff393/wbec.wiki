@@ -8,7 +8,7 @@ Erasing is usually not needed (and would delete the WiFi credentials).
 
 # Flashing via Web browser (available since Release 0.3.0)
 Make sure, that the WiFi connection is good. When the update is interrupted, the device can only be flashed via USB.  
-Deactivate the powerfox function by removing at least one of the cfpPfox... parameters (e.g. your e-mail), followed by a reset (http://x.x.x.x/reset).   
+When powerfox function is active: Deactivate it by removing at least one of the cfpPfox... parameters (e.g. your e-mail), followed by a reset (http://x.x.x.x/reset).   
 - Open http://x.x.x.x/update  (some old versions had /ota instead)
 - Select Bin file (wbec_**firmware**_x.y.z.bin --> DON'T use wbec_complete__x.y.z.bin)
 - Click "Update" button
