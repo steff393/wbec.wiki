@@ -24,6 +24,9 @@ Explanation of parameters:
 Changes will become effective **after a reset** of wbec.
 
 ## Default values of firmware releases
+### 0.4.0 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.0/total?color=blue&style=flat-square)  
+
 ### 0.3.0 
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.3.0/total?color=blue&style=flat-square)  
 `{"cfgApSsid":"wbec","cfgApPass":"wbec1234","cfgCntWb":1,"cfgMbCycleTime":10,"cfgMbDelay":100,"cfgMbTimeout":60000,"cfgStandby":4,"cfgMqttIp":"","cfgMqttLp":[]}`
