@@ -13,3 +13,5 @@ When powerfox function is active: Deactivate it by removing at least one of the 
 - Select Bin file (wbec_**firmware**_x.y.z.bin --> DON'T use wbec_complete__x.y.z.bin)
 - Click "Update" button
 - Wait few seconds, until OK message
+  
+Sometimes the OK message doesn't come, although the update was successful. You can check the version via /json
