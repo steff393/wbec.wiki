@@ -1,4 +1,4 @@
-_--- This function is still under development, planned for next release ---_
+_--- This function is still under development ---_
 
 ## Introduction
 The most convenient way to support "PV Charging" with wbec is via systems like openWB, EVCC, Wallbox Steuerung, etc. But all these systems require additional HW like a Raspberry Pi, which have to be configured/maintained.  
