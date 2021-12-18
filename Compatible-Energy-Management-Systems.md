@@ -33,6 +33,10 @@ Tested: Yes, values are displayed with adapter mentioned above (not yet tested w
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Yes  
 
+* IP-Symcon
+Open-Source SW, can be executed on a Raspberry Pi  
+Tested: Yes 
+
 * Home Assistant  
 Integration via the /json interface or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
 Open-Source SW, can be executed on a Raspberry Pi  
