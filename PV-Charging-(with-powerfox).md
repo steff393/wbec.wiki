@@ -74,8 +74,8 @@ uint16_t cfgPvOffset;                 // =0  PV charging: Offset for the availab
 <img src="https://i.ibb.co/DtZC9tp/wbec-Web-Interface2.png"> 
 
 ## PV charging **without powerfox**
-_---Currently in development---_
-Goal is to enable to PV charging algo even if no powerfox is used. The consumption(+)/feed(-) can then be set via JSON, e.g.:
-http://<ip>/json?pvWatt=3000   (=3kW Bezug)
-http://<ip>/json?pvWatt=-1234  (=1,234kW Einspeisung)
-This can be used, when the consumption/feed is known by any other home automation system / HEMS, which can directly access wbec.
+_---Currently in development---_  
+Goal is to enable to PV charging algo even if no powerfox is used. The consumption(+)/feed(-) can then be set via JSON, e.g.:  
+http://<ip>/json?pvWatt=3000   (=3kW Bezug)  
+http://<ip>/json?pvWatt=-1234  (=1,234kW Einspeisung)  
+This can be used, when the consumption/feed is known by any other home automation system / HEMS, which can directly access wbec.  
