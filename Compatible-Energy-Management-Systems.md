@@ -18,7 +18,7 @@ Tested: Yes
 
 * Solaranzeige  
 Integration as simulated go-eCharger  
-Tested: Not yet  
+Tested: Yes 
 
 * Loxone  
 Integration via the /json interface or as simulated go-eCharger  
