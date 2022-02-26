@@ -23,6 +23,9 @@ Explanation of parameters:
 
 Changes will become effective **after a reset** of wbec.
 ## Default values of firmware releases
+### 0.4.4 
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.4/total?color=blue&style=flat-square)  
+
 ### 0.4.3 
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.3/total?color=blue&style=flat-square)  
 
