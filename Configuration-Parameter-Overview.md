@@ -18,8 +18,8 @@ Explanation of parameters:
 |char     |cfgMqttIp[16]      |IP address of MQTT broker, "" to disable MQTT (only IP, no port needed)|
 |uint16_t |cfgMqttPort;       |Port of MQTT broker (optional)
 |uint8_t  |cfgMqttLp[WB_CNT]  |Array with assignments to openWB loadpoints, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1 (mandatory for MQTT usage, e.g. [1], because it's needed for the topic name)|
-|char     |cfgMqttUser[32]    |MQTT: Username|
-|char     |cfgMqttPass[32]    |MQTT: Password|
+|char     |cfgMqttUser[32]    |MQTT: Username (optional)
+|char     |cfgMqttPass[32]    |MQTT: Password (optional)
 |char     |cfgNtpServer[30]   |NTP server e.g. "fritz.box" for local access, if empty: "europe.pool.ntp.org"|
 |char     |cfgFoxUser[32];    |powerfox: Username|
 |char     |cfgFoxPass[16];    |powerfox: Password|
@@ -30,8 +30,8 @@ Explanation of parameters:
 |uint8_t  |cfgPvLimStop;      |PV charging: Target current to stop charging when below (in 0.1A)|
 |uint8_t  |cfgPvPhFactor;     |PV charging: Power/Current factor, e.g. 69: 1A equals 690W at 3phases, 23: 1A equals 230W at 1phase|
 |uint16_t |cfgPvOffset;       |PV charging: Offset for the available power calculation (in W); can be used to assure that no/less current is consumed from net|
-|uint8_t  |cfgWifiSleepMode;  |Set sleep type for power saving, recomendation is 255 (=no influence) or 0 (=WIFI_NONE_SLEEP)|
-|uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive|
+|uint8_t  |cfgWifiSleepMode;  |Set sleep type for power saving, recomendation is 255 (=no influence) or 0 (=WIFI_NONE_SLEEP) (see #12)|
+|uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive (see #18)|
 |char     |cfgSolarEdgeIp[16];|IP address of SolarEdge inverter, "" to disable|
 |uint16_t |cfgBootlogSize;    |Size of the bootlog buffer for debugging, max. 5000 [bytes]|
 
