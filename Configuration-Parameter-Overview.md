@@ -34,7 +34,7 @@ Explanation of parameters:
 |uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive (see #18)|
 |char     |cfgSolarEdgeIp[16];|IP address of SolarEdge inverter, "" to disable|
 |uint16_t |cfgBootlogSize;    |Size of the bootlog buffer for debugging, max. 5000 [bytes]|
-
+|uint16_t |cfgBtnDebounce;    |Debounce time for button [ms], typ. 300ms
 
 
 
