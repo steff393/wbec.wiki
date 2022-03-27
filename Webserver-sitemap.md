@@ -5,7 +5,8 @@ http:// < ip >
 Simple web interface to read some values and set the load current.
 
 * /json  
-Display all internal values (see readme.md)
+Display all internal values (see readme.md)  
+Use also /json?id=2 to get for example only the values of the 3rd box ('id' counts zero-based)
 
 * /edit  
 Show files in the LittleFS
@@ -35,4 +36,7 @@ Subset of the go-eCharger API needed for openWB/EVCC, e.g. mqtt?payload=alw=1
 Firmware update (/ota in some test versions)
 
 * /bootlog  
-Outputs the debug buffer (can be cleared by /bootlog_reset)
+Outputs the debug buffer (can be cleared by /bootlog_reset)  
+
+* /gpio  
+Get status of D3 or change it with /gpio?on or /gpio?off  
