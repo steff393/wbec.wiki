@@ -40,3 +40,14 @@ Outputs the debug buffer (can be cleared by /bootlog_reset)
 
 * /gpio  
 Get status of D3 or change it with /gpio?on or /gpio?off  
+
+## Web Interface for 2 or more wallboxes
+The web interface is usually for only one wallbox. But it's possible to activate buttons to select more wallboxes.  
+Simply open the following files in http://wbec.local/edit and remove the comment lines:  
+* web.html: Remove `<!--` and `-->`  
+https://github.com/steff393/wbec/blob/0984dac5ec1f5b59f4c718a8273763da067619ae/data/web.html#L20-L27  
+
+* web.js: Remove `/*` and `*/`   
+https://github.com/steff393/wbec/blob/0984dac5ec1f5b59f4c718a8273763da067619ae/data/web.js#L91-L101  
+
+Feel free to add remove buttons or rename them according to your needs.  
