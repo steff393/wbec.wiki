@@ -50,4 +50,4 @@ https://github.com/steff393/wbec/blob/0984dac5ec1f5b59f4c718a8273763da067619ae/d
 * web.js: Remove `/*` and `*/`   
 https://github.com/steff393/wbec/blob/0984dac5ec1f5b59f4c718a8273763da067619ae/data/web.js#L91-L101  
 
-Feel free to add remove buttons or rename them according to your needs.  
+Feel free to add/remove buttons or rename them according to your needs.  
