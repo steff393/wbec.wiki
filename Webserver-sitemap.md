@@ -12,10 +12,7 @@ Use also /json?id=2 to get for example only the values of the 3rd box ('id' coun
 Show files in the LittleFS
 
 * /cfg  
-Returns the content of cfg.json (just for testing purposes)
-
-* /delete_cfg  
-Deletes the config file cfg.json. It will be re-created with default values at next reset. 
+Returns the content of cfg.json (just for testing purposes)  
 
 * /reset  
 Trigger a reset
