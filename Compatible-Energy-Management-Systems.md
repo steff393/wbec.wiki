@@ -1,7 +1,6 @@
 ### List of compatible Energy Management Systems (HEMS) or Home Automation solutions
 
 * [Wallbox Steuerung](https://android.chk.digital/ecar-charger-control/)  (incl optionaler PV-Regelung)  
-Integration as simulated go-eCharger  
 Since version 2.14.9 it's possible to select "Heidelberg Energy Control via wbec" and control several boxes  
 Android-App ([Play Store](https://play.google.com/store/apps/details?id=com.chk.go_elocal&hl=de&gl=US))  
 Tested: Yes  
@@ -12,7 +11,7 @@ Open-Source SW, can be executed on a Raspberry Pi
 Tested: Yes
 
 * EVCC  
-Integration as simulated go-eCharger  
+Integration via MQTT (-> install Mosquitto as MQTT-Broker)   
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Yes  
 
