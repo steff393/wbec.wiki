@@ -32,7 +32,8 @@ Explanation of parameters:
 |uint16_t |cfgPvOffset;       |PV charging: Offset for the available power calculation (in W); can be used to assure that no/less current is consumed from net|
 |uint8_t  |cfgWifiSleepMode;  |Set sleep type for power saving, recomendation is 255 (=no influence) or 0 (=WIFI_NONE_SLEEP) (see #12)|
 |uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive (see #18)|
-|char     |cfgSolarEdgeIp[16];|IP address of SolarEdge inverter, "" to disable|
+|char     |cfgInverterIp[16]; |IP address of inverter, "" to disable|
+|uint8_t  |cfgInverterType;   |0=off, 1=SolarEdge, 2=Fronius, 3=Kostal (beta)|
 |uint16_t |cfgBootlogSize;    |Size of the bootlog buffer for debugging, max. 5000 [bytes]|
 |uint16_t |cfgBtnDebounce;    |Debounce time for button [ms], typ. 300ms
 
