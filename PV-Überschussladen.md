@@ -9,18 +9,19 @@ Vorteil: Es ist möglich, mehrere Wallboxen an einem wbec zu steuern.
 
 ## PV-Laden nur mit wbec
 wbec hat auch eine primitive Regelung um eigenständig den richtigen Strom für das Überschussladen zu ermitteln. Dies ist jedoch nur für eine einzelne Wallbox möglich (Modbus-ID 1).  
+Dazu muss der Parameter cfgPvActive auf 1 gesetzt werden.
 
 ### Funktionsprinzip
-Die wesentliche Information für das PV-Überschussladen ist die aktuelle Einspeisung ins Stromnetz. Wenn diese hoch genug ist, dann sollte der Ladevorgang gestartet werden. Wenn sie zu niedrig ist (bzw. wenn sogar Strom aus dem Netz bezogen wird), dann soll das Laden unterbrochen werden.  
+Die wesentliche Information für das PV-Überschussladen ist die aktuelle Einspeisung ins Stromnetz. Wenn diese hoch genug ist, dann sollte der Ladevorgang gestartet werden. Wenn sie zu niedrig ist (bzw. wenn sogar Strom aus dem Netz bezogen wird), dann soll das Laden unterbrochen (bzw. die Ladeleistung reduziert) werden.  
 
 ### Parameter
 ```c++
-uint8_t  cfgPvActive;                 //     aktiviert (1) oder deaktiviert (0)
-uint8_t  cfgPvCycleTime;              // =30 Regelinterval (in s)
-uint8_t  cfgPvLimStart;               // =61 Sollstrom, ab dem das Laden gestartet wird (in 0.1A), z.B. 61=6.1A
-uint8_t  cfgPvLimStop;                // =50 Sollstrom, unter dem das Laden gestoppt wird (in 0.1A)
-uint8_t  cfgPvPhFactor;               // =69 Umrechnungsfaktor Strom zu Leistung z.B. 69: 1A = 690W (3-phasig), 23: 1A = 230W (1-phasig)
-uint16_t cfgPvOffset;                 // = 0 Offset für die Berechnung der verfügbaren Leistung (in W); kann genutzt werden, damit keine/weniger Strom aus dem Netz bezogen wird
+uint8_t  cfgPvActive;      // = 0   aktiviert (1) oder deaktiviert (0)
+uint8_t  cfgPvCycleTime;   // =30   Regelinterval (in s)
+uint8_t  cfgPvLimStart;    // =61   Sollstrom, ab dem das Laden gestartet wird (in 0.1A), z.B. 61=6.1A
+uint8_t  cfgPvLimStop;     // =50   Sollstrom, unter dem das Laden gestoppt wird (in 0.1A)
+uint8_t  cfgPvPhFactor;    // =69   Umrechnungsfaktor Strom zu Leistung z.B. 69: 1A = 690W (3-phasig), 23: 1A = 230W (1-phasig)
+uint16_t cfgPvOffset;      // = 0   Offset für die Berechnung der verfügbaren Leistung (in W); kann genutzt werden, damit keine/weniger Strom aus dem Netz bezogen wird
 ```
 
 ### Berechnung
@@ -31,17 +32,39 @@ Mittels cfgPvPhFactor wird daraus der Soll-Strom errechnet.
 Zentrale Größe ist also die aktuelle Einspeisung/Bezug `watt`.  
 Wichtig: Positive Werte entsprechen einem Bezug aus dem Netz. Negative Werte entsprechen einer Einspeisung ins Netz.
 
-Wenn kein Wert direkt vom (Haus-)Stromzähler zur Verfügung steht, dann kann hier z.B. auch die aktuell vom Wechselrichter erzeugte Leistung (- Offset) genutzt werden.  
+Wenn kein Wert direkt vom (Haus-)Stromzähler zur Verfügung steht, dann kann hier z.B. auch die aktuell vom Wechselrichter erzeugte Leistung (- Offset) genutzt werden. Die folgenden Absätze beschreiben, wie der Wert für `watt` aus verschiedenen Geräten automatisch ausgelesen werden kann. 
 
+### Lademodus
+Es gibt 4 Lademodi:  
+- Deaktiviert (0): PV-Funktion ist komplett deaktiviert
+- Aus (1): Aktuell nicht laden
+- PV-Laden (2): Nur Überschüsse aus PV laden
+- Min+PV-Laden (3): Überschüsse aus PV laden, aber immer mindestens den Minimalstrom (typ. 6A / 4,1kW), notfalls auch mit Netzbezug
+
+Der Lademodus kann über verschiedene Wege eingestellt werden:
+- Web Interface `http://wbec.local`   
+![Web Interface](https://i.ibb.co/DtZC9tp/wbec-Web-Interface2.png)
+- API-Aufruf `http://wbec.local/pv?pvMode=1` (Zahlenwert s. oben)  
+- über einen Schalter am Pin D7 (Wechsel zwischen PV-Laden (2) und Aus (1))
+
+
+### Überwachung
+wbec erzeugt eine Datei pv.txt in der die relevanten Werte für die o.g. Berechnung abgelegt werden:  
+Zeitstempel; Bezug/Einspeisung (watt); akt. Ladeleistung (power); akt. Ladestrom; Soll-Ladestrom  
+
+Über die Seite `http://wbec.local/pvChart.html` kann der Inhalt dieser Datei grafisch dargestellt werden.  
+Hinweis: Die in wbec umgesetzte Regelung ist stark vereinfacht. Die o.g. darauf spezialisierten Systeme können das natürlich deutlich besser.  
+
+## Anbindung an Wechselrichter und Stromzähler
 ### Anbindung an SolarEdge Wechselrichter
-###### Getestete Typen: TBD 
+Getestete Typen: TBD  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":1`
 
 
 
 ### Anbindung an Fronius Wechselrichter und Smartmeter
-###### Getestete Typen: TBD 
+Getestete Typen: TBD  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":2`
 
@@ -50,7 +73,7 @@ Nötige Einstellungen am Wechselrichter:
 
 
 ### Anbindung an Kostal Wechselrichter und KSEM
-###### Getestete Typen: TBD 
+Getestete Typen: TBD  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":3`
 
@@ -65,3 +88,8 @@ Die Zugangsdaten müssen in der Datei cfg.json hinterlegt werden, z.B.:
 --> Bezug/Einspeisung werden nun alle 30s über die powerfox API abgerufen
 
 ### Anbindung eigener Systeme
+Der o.g. Wert `watt` (Pos=Bezug, Neg=Einspeisung) kann auch von extern an wbec übergeben werden:  
+`http://wbec.local/pv?pvWatt=3000   (=3kW Bezug)`  
+`http://wbec.local/pv?pvWatt=-1234  (=1,234kW Einspeisung)`  
+
+wbec bestimmt daraus dann den Sollstrom.
