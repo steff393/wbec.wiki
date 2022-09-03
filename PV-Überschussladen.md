@@ -4,7 +4,7 @@ PV-Überschussladen lässt sich einfach mit folgenden Systemen umsetzen:
 - evcc
 - Android App "Wallbox Steuerung"
 
-wbec dient dann nur WLAN-Schnittstelle für die Wallbox und bekommt von den o.g. Systemen den Sollstrom mitgeteilt.  
+wbec dient dann nur als WLAN-Schnittstelle für die Wallbox und bekommt von den o.g. Systemen den Sollstrom mitgeteilt.  
 Vorteil: Es ist möglich, mehrere Wallboxen an einem wbec zu steuern.
 
 ## PV-Laden nur mit wbec
