@@ -51,6 +51,12 @@ meters:
     - source: mqtt
       topic: wbec/lp/1/currL3
 ```
+Additionally, it's needed to configure the following items, see [EVCC documentation](https://docs.evcc.io/docs/reference/configuration/site)
+``` yaml
+sites: 
+loadpoints:
+mqtt:
+```
 
 ### Details regarding MQTT communication
 The MQTT communication is currently mainly intended for connection to openWB.  
