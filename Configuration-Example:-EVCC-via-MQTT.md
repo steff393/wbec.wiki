@@ -13,7 +13,7 @@ Modify cfg.json (using http:// ip /edit):
 - cfgMqttLp: Mapping of Modbus IDs to load points, e.g. [4,2,0,1]: Box0 = LP4, Box1 = LP2, Box2 = no MQTT, Box3 = LP1
   
 Example:  
-`..."cfgMqttIp":"192.168.178.1","cfgMqttLp":[3,1],"cfgMqttUser":"optionalUsername","cfgMqttPass":"optionalPW"...`
+`..."cfgMqttIp":"192.168.178.1","cfgMqttLp":[1],"cfgMqttUser":"optionalUsername","cfgMqttPass":"optionalPW"...`
 
 
 ### Configuration in EVCC:  
