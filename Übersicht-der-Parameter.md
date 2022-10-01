@@ -1,11 +1,11 @@
-Some parameters can be configured in the file cfg.json in LittleFS.
+Parameter können in der Datei cfg.json eingestellt werden. 
 
-The files can be found under http:// < ip > /edit  
+Die Dateien können unter http://wbec.local/edit bearbeitet werden.  
 ![](https://i.ibb.co/6wDWWY0/1.png)
 
-You can also right-click on a file to delete/download it.
+Durch Rechts-Klick auf eine Datei kann diese gelöscht werden.  
+Parameteränderungen werden **nur bei Neustart/Reset** von wbec übernommen!
 
-Explanation of parameters:
 |Type     |Name               |Explanation|
 |---------|-------------------|-----------|  
 |char     |cfgApSsid[32]      |SSID of the initial Access Point|
@@ -34,13 +34,16 @@ Explanation of parameters:
 |uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive (see #18)|
 |char     |cfgInverterIp[16]; |IP address of inverter, "" to disable|
 |uint8_t  |cfgInverterType;   |0=off, 1=SolarEdge, 2=Fronius, 3=Kostal (beta)|
+|uint16_t |cfgInverterPort;   |Overwrite default inverter port setting
+|uint16_t |cfgInverterAddr;   |Overwrite default inverter address setting
+|uint16_t |cfgInvSmartAddr;   |Overwrite default smart meter address setting
 |uint16_t |cfgBootlogSize;    |Size of the bootlog buffer for debugging, max. 5000 [bytes]|
 |uint16_t |cfgBtnDebounce;    |Debounce time for button [ms], typ. 300ms
 
 
 
 
-Changes will become effective **after a reset** of wbec.
+
 ## Download Overview
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.5/total?color=blue&style=flat-square)  
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.4/total?color=blue&style=flat-square)  
