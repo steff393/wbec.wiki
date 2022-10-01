@@ -57,7 +57,7 @@ Hinweis: Die in wbec umgesetzte Regelung ist stark vereinfacht. Die o.g. darauf 
 
 ## Anbindung an Wechselrichter und Stromzähler
 ### Anbindung an SolarEdge Wechselrichter
-Getestete Typen: SE7k, SE9k
+Getestete Typen: SE7k, SE9k  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":1`
 
