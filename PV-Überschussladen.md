@@ -66,7 +66,7 @@ Info siehe hier: https://community.home-assistant.io/t/custom-component-solaredg
 
 
 ### Anbindung an Fronius Wechselrichter und Smartmeter
-Getestete Typen: TBD  
+Getestete Typen: Fronius Symo 17.5 + Fronius Smartmeter
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":2`
 
