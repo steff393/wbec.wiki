@@ -1,3 +1,7 @@
+### Web Interface 3
+![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
+
+
 ### Web Interface 2 (vor November 2022)  
 
 Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür müssen mittels http://wbec.local/edit die folgenden Dateien angepasst werden:  
