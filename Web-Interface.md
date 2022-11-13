@@ -1,6 +1,7 @@
 ### Web Interface 3
 ![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
 
+Umschaltungung mehrerer Wallboxen: s. boxSelection im Quelltext
 
 ### Web Interface 2 (vor November 2022)  
 
