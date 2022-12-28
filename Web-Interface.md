@@ -1,11 +1,17 @@
 ### Web Interface 3
 ![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
 
-Umschaltungung mehrerer Wallboxen: s. boxSelection im Quelltext
+Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür müssen mittels http://wbec.local/edit die folgenden Dateien angepasst werden (s. "boxSelection" im Quelltext):  
+
+web.js:  
+Hier "none" durch "block" ersetzen, um die Buttons anzuzeigen:  
+https://github.com/steff393/wbec/blob/edb8ea2bb1ee3ad996375eefd7ab6921ce1ca224/data/web.js#L80
+
+web.html:  
+Hier kann die Bezeichnung der 3 Buttons bei Bedarf angepasst werden:  
+https://github.com/steff393/wbec/blob/edb8ea2bb1ee3ad996375eefd7ab6921ce1ca224/data/web.html#L40-L44
 
 ### Web Interface 2 (vor November 2022)  
-
-Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür müssen mittels http://wbec.local/edit die folgenden Dateien angepasst werden:  
   
 web.html:  
 Entfernen der Kommentarzeichen `<!--` und `-->` in folgendem Bereich:    
