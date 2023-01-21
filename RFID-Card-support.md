@@ -1,5 +1,4 @@
-_RFID will be supported with next release._  
-_HW still in clarification (waterproof housing for outside usage?)_
+**RFID is not supported in wbecPro and wbecPremium!**  
 
 ### Enable
 - Open the LittleFS file editor using http://x.x.x.x/edit  
