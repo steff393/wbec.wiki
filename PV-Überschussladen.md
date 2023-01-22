@@ -2,7 +2,7 @@
 PV-Überschussladen lässt sich einfach mit folgenden Systemen umsetzen:  
 - openWB
 - evcc
-- Android App "Wallbox Steuerung"
+- Android App "[Wallbox Steuerung](https://android.chk.digital/de/ecar-charger-control/)"
 
 wbec dient dann nur als WLAN-Schnittstelle für die Wallbox und bekommt von den o.g. Systemen den Sollstrom mitgeteilt.  
 Vorteil: Es ist möglich, mehrere Wallboxen an einem wbec zu steuern.
