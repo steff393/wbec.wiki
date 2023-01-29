@@ -39,7 +39,7 @@ Parameteränderungen werden **nur bei Neustart/Reset** von wbec übernommen!
 |uint16_t |cfgInvSmartAddr;   |Overwrite default smart meter address setting
 |uint16_t |cfgBootlogSize;    |Size of the bootlog buffer for debugging, max. 5000 [bytes]|
 |uint16_t |cfgBtnDebounce;    |Debounce time for button [ms], typ. 300ms
-
+|uint16_t |cfgWifiConnectTimeout;|Timeout in seconds to connect to Wifi before change to AP-Mode
 
 
 
