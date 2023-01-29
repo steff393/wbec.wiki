@@ -46,5 +46,9 @@ Integration via the /json interface or MQTT or as simulated go-eCharger (e.g. [B
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Not yet  
 
+* Victron  
+https://community.victronenergy.com/questions/181804/victron-cerbo-via-modbus-mit-einer-heidelberg-wall.html?childToView=182380#answer-182380  
+Tested: Yes
+
 To be continued...  
 Feel free to update this page, if you have the one or other system up and running
