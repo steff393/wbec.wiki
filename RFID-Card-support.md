@@ -1,4 +1,4 @@
-**RFID is not supported in wbecPro and wbecPremium!**  
+**RFID is not supported in wbecLan and wbecPremium!**  
 
 ### Enable
 - Open the LittleFS file editor using http://x.x.x.x/edit  
