@@ -102,9 +102,16 @@ Die Zugangsdaten müssen in der Datei cfg.json hinterlegt werden, z.B.:
 `"cfgFoxUser":"my@mail.com", "cfgFoxPass":"myPassword","cfgFoxDevId":"0123456789AB"`  
 --> Bezug/Einspeisung werden nun alle 30s über die powerfox API abgerufen
 
-### Anbindung eigener Systeme
+### Anbindung eigener Systeme via HTTP
 Der o.g. Wert `watt` (Pos=Bezug, Neg=Einspeisung) kann auch von extern an wbec übergeben werden:  
 `http://wbec.local/pv?pvWatt=3000   (=3kW Bezug)`  
 `http://wbec.local/pv?pvWatt=-1234  (=1,234kW Einspeisung)`  
 
 wbec bestimmt daraus dann den Sollstrom.
+
+### Anbindung eigener Systeme via MQTT
+Eine Einbindung eigener Systeme, z.B. SMLReader, IR-Leseköpfe, Tasmota, o.ä. ist auch per MQTT möglich. Hierzu können folgende Parameter genutzt werden, s. auch Issue #54:  
+`cfgMqttWattTopic`: MQTT Topic, das den Wert für Bezug(+)/Einspeisung(-) enthält (max. 59 Zeichen)  
+`cfgMqttWattJson`: Ein Text, der dazu dient den gesuchten Wert in z.B. einem JSON-String zu finden (max. 14 Zeichen)  
+
+Hierfür wird ein MQTT-Broker benötigt. Weitere Parameter für MQTT sind in der Parameterübersicht im Wiki beschrieben.  
