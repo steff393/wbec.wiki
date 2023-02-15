@@ -79,6 +79,8 @@ Getestete Typen: TBD
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":3`
 
+Es muss die Adresse vom KSEM eingetragen werden, nicht die vom Wechselrichter. Der KSEM muss als "Modbus TCP Slave" eingestellt sein.  
+
 
 ### Anbindung an Huawai Wechselrichter mit angeschlossenem Smartmeter (!noch im Test!)
 Getestete Typen: TBD  
