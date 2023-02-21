@@ -48,7 +48,7 @@ Tested: Not yet
 
 * Victron  
 https://community.victronenergy.com/questions/181804/victron-cerbo-via-modbus-mit-einer-heidelberg-wall.html?childToView=182380#answer-182380  
-Tested: Yes
+Tested: (Yes)? - not sure if it works like this for all Victron systems
 
 To be continued...  
 Feel free to update this page, if you have the one or other system up and running
