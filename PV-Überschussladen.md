@@ -82,10 +82,16 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 Es muss die Adresse vom KSEM eingetragen werden, nicht die vom Wechselrichter. Der KSEM muss als "Modbus TCP Slave" eingestellt sein.  
 
 
-### Anbindung an Huawai Wechselrichter mit angeschlossenem Smartmeter (!noch im Test!)
-Getestete Typen: TBD  
+### Anbindung an Huawai Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
+Getestete Typen: Huawei Sun2000 Wechselrichter mit DTSU 666 Power Meter  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`
+
+
+### Anbindung an SMA Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
+Getestete Typen: Sunny Tripower STP8-10-3AV-40 aus 2021  
+wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":5`
 
 
 ### Anbindung an Shelly 3EM
