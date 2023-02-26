@@ -94,6 +94,18 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":5`
 
 
+### Anbindung an Victron über Modbus TCP (ab v1.4.8)
+Getestete Typen: TBD (Test noch nicht abgeschlossen)  
+wbec kann den Wert für "com.victronenergy.system --> Grid Lx" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":6`
+
+
+### Anbindung an E3DC über Modbus TCP (ab v1.4.8)
+Getestete Typen: TBD (Test noch nicht abgeschlossen)  
+wbec kann den Wert für "Leistung am Netzübergabepunkt" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":7`
+
+
 ### Anbindung an Shelly 3EM
 Der [Shelly 3EM](https://www.shelly.cloud/de/products/product-overview/shelly-3em-1) ist ein Gerät, um den Strom am Hausanschluss zu messen und die gemessenen Werte über WLAN zur Verfügung zu stellen. wbec kann auf diesen Wert zugreifen und den Ladestrom entsprechend regeln.  
 Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
