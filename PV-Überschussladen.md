@@ -95,7 +95,7 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 
 
 ### Anbindung an Victron über Modbus TCP (ab v1.4.8)
-Getestete Typen: TBD (Test noch nicht abgeschlossen)  
+Getestete Typen: Victron cerbo gx (inkl. Smartmeter Victron EM24 RS485, Wechselrichter Multiplus2 5000)  
 wbec kann den Wert für "com.victronenergy.system --> Grid Lx" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":6`
 
