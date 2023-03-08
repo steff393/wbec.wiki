@@ -30,6 +30,8 @@ Parameteränderungen werden **nur bei Neustart/Reset** von wbec übernommen!
 |uint8_t  |cfgPvLimStop;      |PV charging: Target current to stop charging when below (in 0.1A)|
 |uint8_t  |cfgPvPhFactor;     |PV charging: Power/Current factor, e.g. 69: 1A equals 690W at 3phases, 23: 1A equals 230W at 1phase|
 |uint16_t |cfgPvOffset;       |PV charging: Offset for the available power calculation (in W); can be used to assure that no/less current is consumed from net|
+|uint8_t  |cfgPvInvert;       |Invert the watt value (pos./neg.)|
+|uint16_t |cfgTotalCurrMax;   |<still beta> Total current limit for load management (in 0.1A) ! **Use only with appropriate Fuse** !
 |uint8_t  |cfgWifiSleepMode;  |Set sleep type for power saving, recomendation is 255 (=no influence) or 0 (=WIFI_NONE_SLEEP) (see #12)|
 |uint8_t  |cfgLoopDelay;      |Delay [ms] at end of main loop, might have an impact on web server reactivitiy, default: 255 = inactive (see #18)|
 |char     |cfgShellyIp[16];   |IP address of Shelly 3em, "" to disable 
