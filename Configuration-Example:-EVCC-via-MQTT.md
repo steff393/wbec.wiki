@@ -5,7 +5,7 @@ This offers a way to use several Heidelberg Energy Control wallboxes on one wbec
 You need an MQTT broker running on your system, for example: https://mosquitto.org/download/  
 Unlike openWB, EVCC doesn't have an own MQTT broker included.  
 
-If you use only 1 Heidelberg Energy Control and don't want to setup an MQTT broker, then you still can configure wbec as an go-eCharger in EVCC.
+(If you use only 1 Heidelberg Energy Control and don't want to setup an MQTT broker, then you still can configure wbec as an go-eCharger in EVCC. --> not recommended, sponsor token needed meanwhile)  
 
 ### Configuration in wbec:
 Modify cfg.json (using http:// ip /edit):
