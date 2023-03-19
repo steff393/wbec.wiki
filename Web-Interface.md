@@ -1,4 +1,14 @@
+### Web Interface 4
+Vielen Dank an [jb-io](https://github.com/jb-io)  
+Optisch wie Web Interface 3
+
+Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür muss mittels http://wbec.local/edit die folgende Datei angepasst werden:  
+
+web.html:  
+https://github.com/steff393/wbec/blob/3ce04e648a8c3a5e9958ace25921cf8810e2ac7c/data/web.html#L37-L41
+
 ### Web Interface 3
+Vielen Dank an [AMiketta](https://github.com/AMiketta/)  
 ![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
 
 Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür müssen mittels http://wbec.local/edit die folgenden Dateien angepasst werden (s. "boxSelection" im Quelltext):  
