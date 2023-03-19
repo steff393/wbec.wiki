@@ -1,6 +1,6 @@
 ### Web Interface 4
 Vielen Dank an [jb-io](https://github.com/jb-io)  
-Optisch wie Web Interface 3
+Optisch wie Web Interface 3 (s. Bild unten)
 
 Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, im Web Interface (http://wbec.local/) zwischen den Wallboxen umzuschalten. Dafür muss mittels http://wbec.local/edit die folgende Datei angepasst werden:  
 
