@@ -45,7 +45,7 @@ Der Lademodus kann über verschiedene Wege eingestellt werden:
 - Web Interface `http://wbec.local`   
 ![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
 - API-Aufruf `http://wbec.local/pv?pvMode=1` (Zahlenwert s. oben)  
-- über einen Schalter am Pin D7 (Wechsel zwischen PV-Laden (2) und Aus (1))
+- über einen Schalter am Pin D7 (Wechsel zwischen PV-Laden (2) und Aus (1)) (variantenabhängig!)
 
 
 ### Überwachung
