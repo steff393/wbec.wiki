@@ -138,7 +138,7 @@ Die nötigen Parameter in der Datei cfg.json sind wie folgt:
 `cfgPvHttpJson`: Ein Text, der dazu dient den gesuchten Wert in z.B. einem JSON-String zu finden (max. 29 Zeichen)  
 
 Im folgenden Beispiel würde wbec die Seite "http://192.168.178.100/cm?cmnd=status 10" aufrufen und dort die Zahl nach dem Text `power_curr":` suchen:  
-`"cfgPvActive":1, "cfgPvHttpIp":"192.168.178.100","cfgPvHttpPath":"/cm?cmnd=status%2010","cfgPvHttpJson":"power_curr\":"`  
+`"cfgPvActive":1,"cfgPvHttpIp":"192.168.178.100","cfgPvHttpPath":"/cm?cmnd=status%2010","cfgPvHttpJson":"power_curr\":"`  
 
 
 ### Anbindung eigener Systeme via MQTT
