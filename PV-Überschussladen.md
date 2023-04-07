@@ -129,9 +129,21 @@ Der o.g. Wert `watt` (Pos=Bezug, Neg=Einspeisung) kann auch von extern an wbec �
 
 wbec bestimmt daraus dann den Sollstrom.
 
+### Anbindung eigener Systeme via HTTP, z.B. IR-Lesekopf (ab v1.4.9)
+wbec kann typische IR-Leseköpfe auslesen, wenn diese eine http-Schnittstelle haben. Dies geht z.B. bei den typischen Tasmota-Leseköpfen.
+Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`cfgPvHttpIp`: IP-Adresse des Lesekopfs  
+`cfgPvHttpPath`: Adresse (nach der IP), die aufgerufen werden soll, beginnend mit '/'   
+`cfgPvHttpPort`: optional, default: Port 80  
+`cfgPvHttpJson`: Ein Text, der dazu dient den gesuchten Wert in z.B. einem JSON-String zu finden (max. 29 Zeichen)  
+
+Im folgenden Beispiel würde wbec die Seite "http://192.168.178.100/cm?cmnd=status 10" aufrufen und dort die Zahl nach dem Text `power_curr":` suchen:  
+`"cfgPvActive":1, "cfgPvHttpIp":"192.168.178.100","cfgPvHttpPath":"/cm?cmnd=status%2010","cfgPvHttpJson":"power_curr\":"`  
+
+
 ### Anbindung eigener Systeme via MQTT
 Eine Einbindung eigener Systeme, z.B. SMLReader, IR-Leseköpfe, Tasmota, o.ä. ist auch per MQTT möglich. Hierzu können folgende Parameter genutzt werden, s. auch Issue #54:  
 `cfgMqttWattTopic`: MQTT Topic, das den Wert für Bezug(+)/Einspeisung(-) enthält (max. 59 Zeichen)  
-`cfgMqttWattJson`: Ein Text, der dazu dient den gesuchten Wert in z.B. einem JSON-String zu finden (max. 14 Zeichen)  
+`cfgMqttWattJson`: Ein Text, der dazu dient den gesuchten Wert in z.B. einem JSON-String zu finden (max. 29 Zeichen)  
 
 Hierfür wird ein MQTT-Broker benötigt. Weitere Parameter für MQTT sind in der Parameterübersicht im Wiki beschrieben.  
