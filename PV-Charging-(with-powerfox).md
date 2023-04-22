@@ -1,4 +1,5 @@
-_--- This function is still under development ---_
+_--- This function is still under development ---_  
+_--- Not supported by wbecLan !!! ---_
 
 ## Introduction
 The most convenient way to support "PV Charging" with wbec is via systems like openWB, EVCC, Wallbox Steuerung, etc. But all these systems require additional HW like a Raspberry Pi, which have to be configured/maintained.  
@@ -24,7 +25,7 @@ Communcication with the powerfox API is only possible via https/TLS. This is qui
 
 Therefore the following limitations had to be applied:
 - only 1 wallbox can be supported
-- the usual http://x.x.x.x/json should not be used, as it uses much heap, which might lead to heap fragmentation (-> no big block for TLS can be reserved anymore). An alternative is http://x.x.x.x/pfox, which contains less, but still all relevant data  
+- the usual http://x.x.x.x/json should not be used, as it uses much heap, which might lead to heap fragmentation (-> no big block for TLS can be reserved anymore). An alternative is http://x.x.x.x/pv, which contains less, but still all relevant data  
 ```c++
 {
   "box": {
@@ -36,8 +37,8 @@ Therefore the following limitations had to be applied:
   "modbus": {
     "millis": 235290
   },
-  "pfox": {
-    "enabled": true,
+  "pv": {
+    "mode": 2,
     "watt": -23
   }
 }
@@ -55,8 +56,7 @@ Set your account data in cfg.json, e.g.:
 --> This activates reading the power every 30s from the powerfox API  
 
 Enable the PV charging based on powerfox by:  
-`http://x.x.x.x/pfox?enabled=1        (0 to disable) --> deprecated`  
-`http://x.x.x.x/pfox?mode=1        (0 to disable, 1 for PV charging, 2 for Min+PV charging)`  
+`http://x.x.x.x/pv?pvMode=1        (0 to disable, 1 for Off, 2 for PV charging, 3 for Min+PV charging)`  
 --> wbec will adapt now the current limit of the wallbox every 60s. 
 
 ## Parameters
@@ -68,15 +68,3 @@ uint8_t  cfgPvLimStop;                // =50 PV charging: Target current to stop
 uint8_t  cfgPvPhFactor;               // =69 PV charging: Power/Current factor, e.g. 69: 1A equals 690W at 3phases, 23: 1A equals 230W at 1phase
 uint16_t cfgPvOffset;                 // =0  PV charging: Offset for the available power calculation (in W); can be used to assure that no/less current is consumed from net
 ```
-
-## Web Interface
-`http://x.x.x.x/web.html`  
-<img src="https://i.ibb.co/DtZC9tp/wbec-Web-Interface2.png"> 
-
-## PV charging **without powerfox**
-_---Currently in development---_  
-Goal is to enable to PV charging algo even if no powerfox is used. The consumption(+)/feed(-) can then be set via JSON, e.g.:  
-`http://x.x.x.x/json?pvWatt=3000   (=3kW Bezug)`  
-`http://x.x.x.x/json?pvWatt=-1234  (=1,234kW Einspeisung)`  
-
-This can be used, when the consumption/feed is known by any other home automation system / HEMS, which can directly access wbec.  
