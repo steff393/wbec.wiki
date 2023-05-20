@@ -23,3 +23,6 @@ And these topics will be published whenever a new Modbus transmission is complet
 `openWB/set/lp/1/chargeStat Status, ob gerade geladen wird, nur 0 (nein) oder 1 (ja)`  
   
 The examples mentioned above are for load point 1. The 1 in the topic can be replaced by another number using cfgMqttLp (see above).  
+
+### Details for openWB 2.0
+see #75
