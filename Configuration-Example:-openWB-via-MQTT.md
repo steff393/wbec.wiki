@@ -25,4 +25,4 @@ And these topics will be published whenever a new Modbus transmission is complet
 The examples mentioned above are for load point 1. The 1 in the topic can be replaced by another number using cfgMqttLp (see above).  
 
 ### Details for openWB 2.0
-see #75
+see Issue [#75](https://github.com/steff393/wbec/issues/75)
