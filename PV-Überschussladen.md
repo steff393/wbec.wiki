@@ -112,6 +112,12 @@ Die nötigen Parameter in der Datei cfg.json sind wie folgt:
 `"cfgPvActive":1, "cfgShellyIp":"192.168.xxx.yyy"`  
 
 
+### Anbindung an Shelly 3EM Pro (ab v1.4.9)
+Der Shelly 3EM Pro ist ein Gerät, um den Strom am Hausanschluss zu messen und die gemessenen Werte über WLAN zur Verfügung zu stellen. wbec kann auf diesen Wert zugreifen und den Ladestrom entsprechend regeln. Siehe unten, "Anbindung eigener Systeme via HTTP".   
+Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvHttpIp":"192.168.178.33","cfgPvHttpPath":"/rpc/Shelly.GetStatus","cfgPvHttpJson":"total_act_power\":"`  
+
+
 ### Anbindung an powerfox poweropti
 Der [powerfox poweropti](https://poweropti.powerfox.energy/) wird an die optische Schnittstelle des Stromzählers angeschlossen und sendet den aktuellen Bezug/Einspeisung an die Cloud (eine lokale Lösung ist leider nicht möglich).  
 ###### Nachteile
