@@ -37,9 +37,9 @@ Open-Source SW, can be executed on a Raspberry Pi
 Tested: Yes 
 
 * Home Assistant  
-Integration via the /json interface or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
+Integration via the /json interface (REST Interface) or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
 Open-Source SW, can be executed on a Raspberry Pi  
-Tested: Not yet  
+Tested: Yes  
 
 * openHAB  
 Integration via the /json interface or MQTT or as simulated go-eCharger (e.g. [Binding](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.goecharger))  
