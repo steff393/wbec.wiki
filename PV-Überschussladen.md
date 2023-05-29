@@ -74,12 +74,20 @@ Nötige Einstellungen am Wechselrichter:
 ![Fronius Konfiguration](https://user-images.githubusercontent.com/33346822/187032965-1d27e957-21e0-40d3-a251-484c7f2f11c7.png)
 
 
-### Anbindung an Kostal Wechselrichter und KSEM
-Getestete Typen: TBD  
-wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+### Anbindung an Kostal Wechselrichter mit KSEM
+Getestete Typen: KSEM
+wbec kann das KSEM (Kostal Smart Energy Meter) über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":3`
 
 Es muss die Adresse vom KSEM eingetragen werden, nicht die vom Wechselrichter. Der KSEM muss als "Modbus TCP Slave" eingestellt sein.  
+
+
+### Anbindung an Kostal Wechselrichter (ohne KSEM) (ab v1.4.9)
+Getestete Typen: Kostal Plenticore Plus 10  
+wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":8, "cfgPvCalcMode":1`  
+
+Da der ausgelesene Wert nicht Bezug/Einspeisung am Hausübergabepunkt beinhaltet, sondern nur die aktuell erzeugte PV-Leistung, muss der Parameter cfgPvCalcMode von 0 (Default) auf 1 geändert werden. Zusätzlich kann es sinnvoll sein, den geschätzten Hausverbrauch mittels cfgPvOffset abzuziehen (s. Formel oben, nur positive Werte erlaubt!).
 
 
 ### Anbindung an Huawai Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
