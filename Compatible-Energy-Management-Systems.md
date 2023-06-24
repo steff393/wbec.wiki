@@ -38,6 +38,7 @@ Tested: Yes
 
 * Home Assistant  
 Integration via the /json interface (REST Interface) or as simulated go-eCharger (e.g. [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger))  
+Weitere Infos zur [automatischen Integration in Home Assistant](https://github.com/steff393/wbec/pull/81)  
 Open-Source SW, can be executed on a Raspberry Pi  
 Tested: Yes  
 
