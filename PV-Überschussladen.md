@@ -73,6 +73,8 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 Nötige Einstellungen am Wechselrichter:  
 ![Fronius Konfiguration](https://user-images.githubusercontent.com/33346822/187032965-1d27e957-21e0-40d3-a251-484c7f2f11c7.png)
 
+Neuere Fronius Symo (Gen24) haben evtl. nicht 240 als Modbus-Adresse/ID, sondern 200. Dies kann über folgenden Parameter angepasst werden:    
+`"cfgInverterAddr":200`  
 
 ### Anbindung an Kostal Wechselrichter mit KSEM
 Getestete Typen: KSEM
