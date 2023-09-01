@@ -121,7 +121,8 @@ Der [Shelly 3EM](https://www.shelly.cloud/de/products/product-overview/shelly-3e
 Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgShellyIp":"192.168.xxx.yyy"`  
 
-Alternativ: `"cfgPvActive":1, "cfgPvHttpIp":"192.168.xxx.yyy", "cfgPvHttpPath":"/status", "cfgPvHttpJson":"total_power\":"`  
+Alternativ:  
+`"cfgPvActive":1, "cfgPvHttpIp":"192.168.xxx.yyy", "cfgPvHttpPath":"/status", "cfgPvHttpJson":"total_power\":"`  
 
 
 ### Anbindung an Shelly 3EM Pro (ab v1.4.9)
