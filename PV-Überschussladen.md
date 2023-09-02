@@ -104,6 +104,16 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":5`
 
 
+### Anbindung an SMA Sunny Home Manager 2.0 (ab v1.4.8)
+Getestete Typen: SHM 2.0 zusammen mit einem Sunny Tripower 8.0 Smart Energy (Danke Lukas!)  
+wbec kann den SHM 2.0 über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":5, "cfgInverterAddr":3`  
+cfgInverterAddr = Einstellung "Kommunikationsart -> Unit ID"
+
+Ggf. muss außerdem das Register um 1 erhöht werden (evtl. abhängig von der Einstellung "Kommunikationsart -> Modbus SunSpec Profilversion"):  
+`"cfgInvRegToGrid":30868, "cfgInvRegFromGrid":30866`  
+
+
 ### Anbindung an Victron über Modbus TCP (ab v1.4.8)
 Getestete Typen: Victron cerbo gx (inkl. Smartmeter Victron EM24 RS485, Wechselrichter Multiplus2 5000), Victron Easy Control GX    
 wbec kann den Wert für "com.victronenergy.system --> Grid Lx" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
