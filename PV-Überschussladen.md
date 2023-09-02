@@ -34,6 +34,21 @@ Wichtig: Positive Werte entsprechen einem Bezug aus dem Netz. Negative Werte ent
 
 Wenn kein Wert direkt vom (Haus-)Stromzähler zur Verfügung steht, dann kann hier z.B. auch die aktuell vom Wechselrichter erzeugte Leistung (- Offset) genutzt werden. Die folgenden Absätze beschreiben, wie der Wert für `watt` aus verschiedenen Geräten automatisch ausgelesen werden kann. 
 
+Weitere Berechnungsmodi:
+```c++
+// cfgPvCalcMode = 0: Standard
+verf. Leistung = Bez./Einsp. + Ladeleistung - Offset
+availPower     = -watt       + power        - cfgPvOffset
+
+// cfgPvCalcMode = 1: wenn nur die erzeugte PV-Leistung berücksichtigt werden soll
+verf. Leistung = PV-Leistung                - Offset
+availPower     = -watt                      - cfgPvOffset
+
+// cfgPvCalcMode = 2: Berücksichtigung der Batterie(ent)ladeleistung
+verf. Leistung = Bez./Einsp. + Ladeleistung - Offset      + Batterieleistung (nur bei Entladung)
+availPower     = -watt       + power        - cfgPvOffset + pvBatt
+```
+
 ### Lademodus
 Es gibt 4 Lademodi:  
 - Deaktiviert (0): PV-Funktion ist komplett deaktiviert
