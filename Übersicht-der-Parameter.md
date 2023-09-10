@@ -48,6 +48,11 @@ Parameteränderungen werden **nur bei Neustart/Reset** von wbec übernommen!
 
 
 ## Download Overview
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.5.0/total?color=blue&style=flat-square)  
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.9/total?color=blue&style=flat-square)  
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.8/total?color=blue&style=flat-square)  
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.7/total?color=blue&style=flat-square)  
+![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.6/total?color=blue&style=flat-square)  
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.5/total?color=blue&style=flat-square)  
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.4/total?color=blue&style=flat-square)  
 ![GitHub release (by tag)](https://img.shields.io/github/downloads/steff393/wbec/v0.4.3/total?color=blue&style=flat-square)  
