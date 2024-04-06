@@ -145,7 +145,7 @@ wbec kann den Wert für "Leistung am Netzübergabepunkt" über Modbus TCP ausles
 ### Anbindung an SAX über Modbus TCP (ab v1.5.2)
 Getestete Typen: SAX-Power Heimspeicher mit EnFluRi-Sensor 
 wbec kann den Wert für "Leistung des Smartmeters" und "Leistung des Speichers" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
-`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":10, "cfgCalcMode":2`  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":10, "cfgPvCalcMode":2`  
 
 
 ### Anbindung an Shelly 3EM
