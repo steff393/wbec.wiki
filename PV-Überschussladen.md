@@ -163,6 +163,22 @@ Die nötigen Parameter in der Datei cfg.json sind wie folgt:
 `"cfgPvHttpIp":"192.168.178.33","cfgPvHttpPath":"/rpc/Shelly.GetStatus","cfgPvHttpJson":"total_act_power\":"`  
 
 
+### Anbindung an Sonnenbatterie (ab v1.4.9)
+Getestete Typen: Sonnenbatterie Eco 8.0 (siehe https://github.com/steff393/wbec/issues/131, vielen Dank an @Gomercity)   
+Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+```c++
+"cfgPvActive":1,
+"cfgPvHttpIp":"192.168.xxx.xxx",     (eigene IP eintragen)
+"cfgPvHttpPath":"/api/v1/status",
+"cfgPvHttpJson":"GridFeedIn_W\":",   (wichtig, hier mit Anführungszeichen und Doppelpunkt)
+"cfgPvHttpPort":8080
+```
+- Anmelden in der Weboberfläche als "USER", Passwort "sonnenUserXXXX" (s. Typenschild)
+- Unter "Software-Integration" die JSON API freischalten (in diesem Fall reicht Read API)
+- Der Pfad und die Abfragemöglichkeiten werden angezeigt: [http://192.168.xxx.xxx:80/api/v2/latestdata](http://192.168.xxx.xxx/api/v2/latestdata)
+- Mit wbec kann nur die API V1 genutzt werden, V2 ist nicht erforderlich 
+
+
 ### Anbindung an powerfox poweropti
 Der [powerfox poweropti](https://poweropti.powerfox.energy/) wird an die optische Schnittstelle des Stromzählers angeschlossen und sendet den aktuellen Bezug/Einspeisung an die Cloud (eine lokale Lösung ist leider nicht möglich).  
 ###### Nachteile
