@@ -148,6 +148,12 @@ wbec kann den Wert für "Leistung des Smartmeters" und "Leistung des Speichers" 
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":10, "cfgPvCalcMode":2`  
 
 
+### Anbindung an Goodwe über Modbus TCP (ab v1.5.3)
+Getestete Typen: GW10KN-ET 
+wbec kann den Wert für "MTTotalActivepower" und "Pbattery1" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Modbus-TCP ist nur mit dem WiFi/LAN-Kit v2 von Goodwe möglich. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":11, "cfgPvCalcMode":2`  
+
+
 ### Anbindung an Shelly 3EM
 Der [Shelly 3EM](https://www.shelly.cloud/de/products/product-overview/shelly-3em-1) ist ein Gerät, um den Strom am Hausanschluss zu messen und die gemessenen Werte über WLAN zur Verfügung zu stellen. wbec kann auf diesen Wert zugreifen und den Ladestrom entsprechend regeln.  
 Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
