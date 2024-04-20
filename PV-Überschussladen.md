@@ -169,8 +169,8 @@ Die nötigen Parameter in der Datei cfg.json sind wie folgt:
 `"cfgPvHttpIp":"192.168.178.33","cfgPvHttpPath":"/rpc/Shelly.GetStatus","cfgPvHttpJson":"total_act_power\":"`  
 
 
-### Anbindung an Sonnenbatterie (ab v1.4.9)
-Getestete Typen: Sonnenbatterie Eco 8.0 (siehe https://github.com/steff393/wbec/issues/131, vielen Dank an @Gomercity)   
+### Anbindung an sonnenBatterie (ab v1.4.9)
+Getestete Typen: sonnenBatterie Eco 8.0 (siehe https://github.com/steff393/wbec/issues/131, vielen Dank an @Gomercity)   
 Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 ```c++
 "cfgPvActive":1,
