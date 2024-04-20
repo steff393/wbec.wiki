@@ -142,14 +142,14 @@ wbec kann den Wert für "Leistung am Netzübergabepunkt" über Modbus TCP ausles
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":7`
 
 
-### Anbindung an SAX über Modbus TCP (ab v1.5.2)
+### Anbindung an SAX (ab v1.5.2)
 Getestete Typen: SAX-Power Heimspeicher mit EnFluRi-Sensor 
 wbec kann den Wert für "Leistung des Smartmeters" und "Leistung des Speichers" über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":10, "cfgPvCalcMode":2`  
 
 
-### Anbindung an Goodwe über Modbus TCP (ab v1.5.3)
-Getestete Typen: GW10KN-ET 
+### Anbindung an Goodwe (ab v1.5.3)
+Getestete Typen: GW10KN-ET  
 wbec kann den Wert für "MTTotalActivepower" und "Pbattery1" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Modbus-TCP ist nur mit dem WiFi/LAN-Kit v2 von Goodwe möglich. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":11, "cfgPvCalcMode":2`  
 
