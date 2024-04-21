@@ -201,6 +201,10 @@ Der o.g. Wert `watt` (Pos=Bezug, Neg=Einspeisung) kann auch von extern an wbec �
 `http://wbec.local/pv?pvWatt=3000   (=3kW Bezug)`  
 `http://wbec.local/pv?pvWatt=-1234  (=1,234kW Einspeisung)`  
 
+Die Batterieleistung kann ähnlich übergeben werden:  
+`http://wbec.local/pv?pvBatt=3000   (=3kW Ladeleistung)`  
+`http://wbec.local/pv?pvBatt=-1234  (=1,234kW Entladeleistung)`  
+
 wbec bestimmt daraus dann den Sollstrom.
 
 ### Anbindung eigener Systeme via HTTP, z.B. IR-Lesekopf (ab v1.4.9)
