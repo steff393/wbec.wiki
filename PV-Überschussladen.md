@@ -177,7 +177,8 @@ Die nötigen Parameter in der Datei cfg.json sind wie folgt:
 "cfgPvHttpIp":"192.168.xxx.xxx",     (eigene IP eintragen)
 "cfgPvHttpPath":"/api/v1/status",
 "cfgPvHttpJson":"GridFeedIn_W\":",   (wichtig, hier mit Anführungszeichen und Doppelpunkt)
-"cfgPvHttpPort":8080
+"cfgPvHttpPort":8080,
+"cfgPvInvert":1
 ```
 - Anmelden in der Weboberfläche als "USER", Passwort "sonnenUserXXXX" (s. Typenschild)
 - Unter "Software-Integration" die JSON API freischalten (in diesem Fall reicht Read API)
