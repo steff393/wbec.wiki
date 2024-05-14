@@ -72,7 +72,7 @@ Hinweis: Die in wbec umgesetzte Regelung ist stark vereinfacht. Die o.g. darauf 
 
 ## Anbindung an Wechselrichter und Stromzähler
 ### Anbindung an SolarEdge Wechselrichter
-Getestete Typen: SE7k, SE9k  
+Getestete Typen: SE7k, SE9k, SE16k    
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":1`
 
@@ -111,6 +111,7 @@ Da der ausgelesene Wert nicht Bezug/Einspeisung am Hausübergabepunkt beinhaltet
 Getestete Typen: Huawei Sun2000 Wechselrichter mit DTSU 666 Power Meter  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`
+Gegebenenfalls auch noch `"cfgInvRegBattery":37765, "cfgPvCalcMode":2`  
 
 
 ### Anbindung an SMA Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
