@@ -110,7 +110,7 @@ Da der ausgelesene Wert nicht Bezug/Einspeisung am Hausübergabepunkt beinhaltet
 ### Anbindung an Huawai Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
 Getestete Typen: Huawei Sun2000 Wechselrichter mit DTSU 666 Power Meter  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
-`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`  
 Gegebenenfalls auch noch `"cfgInvRegBattery":37765, "cfgPvCalcMode":2`  
 
 
@@ -125,7 +125,8 @@ Getestete Typen: SHM 2.0 zusammen mit einem Sunny Tripower 8.0 Smart Energy (Dan
 wbec kann den SHM 2.0 über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":5, "cfgInverterAddr":3`  
 cfgInverterIp = die IP-Adresse des Wechselrichters(!), nicht die des SHM (der WR erhält die Daten vom SHM)  
-cfgInverterAddr = Einstellung "Kommunikationsart -> Unit ID"
+cfgInverterAddr = Einstellung "Kommunikationsart -> Unit ID"  
+Gegebenenfalls auch noch `"cfgInvRegBattery":31395, "cfgPvCalcMode":2`  
 
 Ggf. muss außerdem das Register um 1 erhöht werden (evtl. abhängig von der Einstellung "Kommunikationsart -> Modbus SunSpec Profilversion"):  
 `"cfgInvRegToGrid":30868, "cfgInvRegFromGrid":30866`  
