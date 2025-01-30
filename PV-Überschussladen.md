@@ -112,7 +112,7 @@ Getestete Typen: Huawei Sun2000 Wechselrichter mit DTSU 666 Power Meter
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`  
 Gegebenenfalls auch noch `"cfgInvRegBattery":37765, "cfgPvCalcMode":2`  
-
+In Ausnahmefällen kann es nötig sein, zusätzlich auch `"cfgInvRegPower":32064"` zu setzen.  
 
 ### Anbindung an SMA Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
 Getestete Typen: Sunny Tripower STP8-10-3AV-40 aus 2021  
