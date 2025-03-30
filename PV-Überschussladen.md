@@ -156,10 +156,16 @@ wbec kann den Wert für "MTTotalActivepower" und "Pbattery1" über Modbus TCP au
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":11, "cfgPvCalcMode":2`  
 
 
-### Anbindung an SunGrow(ab v1.5.3)
+### Anbindung an SunGrow (ab v1.5.3)
 Getestete Typen:   
 wbec kann den Wert für "Export Power" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":12`  
+
+
+### Anbindung an AlphaESS (ab v1.5.5)
+Getestete Typen: AlphaESS Smile T10
+wbec kann den Wert für "Total Active power (Grid Meter)" und "Battery Power" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":13, "cfgPvCalcMode":2`  
 
 
 ### Anbindung an Shelly 3EM
