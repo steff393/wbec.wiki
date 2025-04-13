@@ -150,9 +150,9 @@ wbec kann den Wert für "Leistung des Smartmeters" und "Leistung des Speichers" 
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":10, "cfgPvCalcMode":2`  
 
 
-### Anbindung an GoodWe (ab v1.5.3)
+### Anbindung an GoodWe mit Smartmeter (ab v1.5.3)
 Getestete Typen: GW10KN-ET  
-wbec kann den Wert für "MTTotalActivepower" und "Pbattery1" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Modbus-TCP ist nur mit dem WiFi/LAN-Kit v2 von GoodWe möglich. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+wbec kann den Wert für "MTTotalActivepower" und "Pbattery1" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Modbus-TCP ist nur mit dem WiFi/LAN-Kit v2 von GoodWe möglich. Alternativ dazu kann Modbus-TCP in einigen Wechselrichtern auch wie [hier](https://www.photovoltaikforum.com/thread/186135-goodwe-gw10k-et-sammelthread/?postID=3863978#post3863978) beschrieben freigeschalten werden. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":11, "cfgPvCalcMode":2`  
 
 
@@ -166,6 +166,14 @@ wbec kann den Wert für "Export Power" über Modbus TCP auslesen. Modbus-TCP mus
 Getestete Typen: AlphaESS Smile T10  
 wbec kann den Wert für "Total Active power (Grid Meter)" und "Battery Power" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":13, "cfgPvCalcMode":2`  
+
+
+### Anbindung an GoodWe ohne Smartmeter (ab v1.5.5)
+Getestete Typen: GW8KN-ET  
+wbec kann den Wert für "ACActivePower" über Modbus TCP auslesen. Modbus-TCP muss im Wechselrichter aktiviert sein. Modbus-TCP ist nur mit dem WiFi/LAN-Kit v2 von GoodWe möglich. Alternativ dazu kann Modbus-TCP in einigen Wechselrichtern auch wie [hier](https://www.photovoltaikforum.com/thread/186135-goodwe-gw10k-et-sammelthread/?postID=3863978#post3863978) beschrieben freigeschalten werden. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":14, "cfgPvCalcMode":1`  
+
+
 
 
 ### Anbindung an Shelly 3EM
