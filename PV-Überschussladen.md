@@ -174,6 +174,13 @@ wbec kann den Wert für "ACActivePower" über Modbus TCP auslesen. Modbus-TCP mu
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":14, "cfgPvCalcMode":1`  
 
 
+### Anbindung an Solarwatt & FoxESS Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
+Getestete Typen: Inverter vision three 1.0 (6.0 kW)  
+wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4, "cfgInverterAddr":247,"cfgInvRegToGrid":39168`  
+Gegebenenfalls auch noch `"cfgInvRegBattery":39162, "cfgPvCalcMode":2`  
+
+
 
 
 ### Anbindung an Shelly 3EM
