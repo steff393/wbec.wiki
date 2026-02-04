@@ -98,7 +98,8 @@ wbec kann das KSEM (Kostal Smart Energy Meter) über Modbus TCP auslesen. Die n�
 
 Es muss die Adresse vom KSEM eingetragen werden, nicht die vom Wechselrichter. Der KSEM muss als "Modbus TCP Slave" eingestellt sein, in der Regel mit Port 502 und Modbus-ID 240 (im KSEM). Gegebenenfalls kann mittels cfgPvInvert noch das Vorzeichen invertiert werden.  
   
-Alternativ (KSEM G1) können auch folgende Änderungen nötig sein: s. Issue #170
+Alternativ (KSEM G1) können auch folgende Änderungen nötig sein:  
+[Issue 170](https://github.com/steff393/wbec/issues/170)  
 
 
 ### Anbindung an Kostal Wechselrichter (ohne KSEM) (ab v1.4.9)
