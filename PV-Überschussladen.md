@@ -177,6 +177,12 @@ wbec kann den Wert für "ACActivePower" über Modbus TCP auslesen. Modbus-TCP mu
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":14, "cfgPvCalcMode":1`  
 
 
+### Anbindung an Solarlog (ab v1.5.5)
+Getestete Typen: TBD
+wbec kann den Wert für "Total AC Power PAC" über Modbus TCP auslesen. Modbus-TCP muss im Solarlog aktiviert sein. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":14, "cfgInverterAddr":1, "cfgInvRegPowerInv":3502, "cfgPvCalcMode":1`  
+
+
 ### Anbindung an Solarwatt & FoxESS Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
 Getestete Typen: Inverter vision three 1.0 (6.0 kW)  
 wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
