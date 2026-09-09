@@ -116,6 +116,7 @@ wbec kann den Wechselrichter über Modbus TCP auslesen. Die nötigen Parameter i
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":4`  
 Gegebenenfalls auch noch `"cfgInvRegBattery":37765, "cfgPvCalcMode":2`  
 In Ausnahmefällen kann es nötig sein, zusätzlich auch `"cfgInvRegPower":32064"` zu setzen.  
+Huawei EMMA siehe unten.  
 
 ### Anbindung an SMA Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
 Getestete Typen: Sunny Tripower STP8-10-3AV-40 aus 2021  
@@ -181,6 +182,13 @@ wbec kann den Wert für "ACActivePower" über Modbus TCP auslesen. Modbus-TCP mu
 Getestete Typen: TBD
 wbec kann den Wert für "Total AC Power PAC" über Modbus TCP auslesen. Modbus-TCP muss im Solarlog aktiviert sein. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
 `"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":14, "cfgInverterAddr":1, "cfgInvRegPowerInv":3502, "cfgPvCalcMode":1`  
+
+
+### Anbindung an Huawai Wechselrichter mit Emma (ab v1.5.5)
+Getestete Typen: Huawei Sun2000 Wechselrichter mit Smart Guard Backup Box und Huawei Emma  
+wbec kann die Huawei Emma über Modbus TCP auslesen. Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgPvActive":1, "cfgInverterIp":"192.168.xxx.yyy", "cfgInverterType":15`  
+Gegebenenfalls auch noch `"cfgInvRegBattery":37765, "cfgPvCalcMode":2`  
 
 
 ### Anbindung an Solarwatt & FoxESS Wechselrichter mit angeschlossenem Smartmeter (ab v1.4.8)
