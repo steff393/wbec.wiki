@@ -242,6 +242,14 @@ Die Zugangsdaten müssen in der Datei cfg.json hinterlegt werden, z.B.:
 `"cfgFoxUser":"my@mail.com", "cfgFoxPass":"myPassword","cfgFoxDevId":"0123456789AB"`  
 --> Bezug/Einspeisung werden nun alle 30s über die powerfox API abgerufen
 
+
+### Anbindung an Tibber Pulse (ab v1.5.5, zunächst noch experimentell / Laborversion)
+Der Tibber Pulse wird an die optische Schnittstelle des Stromzählers angeschlossen und misst den aktuellen Bezug/Einspeisung. Um diesen Wert lokal auslesen zu können ist die entsprechende Freischaltung in der Tibber Cloud erforderlich für die lokale Schnittstelle (s. https://github.com/marq24/ha-tibber-pulse-local oder https://github.com/micw/tibber-pulse-reader).  
+
+Die nötigen Parameter in der Datei cfg.json sind wie folgt:  
+`"cfgTibberIp":"192.168.xxx.yyy"`  
+
+
 ### Anbindung eigener Systeme via HTTP
 Der o.g. Wert `watt` (Pos=Bezug, Neg=Einspeisung) kann auch von extern an wbec übergeben werden:  
 `http://wbec.local/pv?pvWatt=3000   (=3kW Bezug)`  
