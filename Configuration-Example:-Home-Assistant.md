@@ -1,3 +1,7 @@
+### Auto Discovery
+Ab wbec Version 1.5.5 ist die Home Assistant Auto-Discovery umgesetzt. wbec sendet die entsprechenden Topics eigenständig, wenn cfgHaDiscovery=1 ist.  
+Zunächst noch als experimentelle Version, da die Schnittstelle zu HA sich ändern kann.
+
 ### Einrichtung
 Die einfache Einrichtung ist hier beschrieben: [Issue #81](https://github.com/steff393/wbec/pull/81)
 
