@@ -7,6 +7,9 @@ Wenn man mehrere Wallboxen an einer wbec-Box betreibt gibt es die Möglichkeit, 
 web.html:  
 https://github.com/steff393/wbec/blob/3ce04e648a8c3a5e9958ace25921cf8810e2ac7c/data/web.html#L37-L41
 
+Für Nutzung des Ladelogs sollte ebenso in der Datei log.js die Anzahl der Wallboxen erhöht werden:  
+https://github.com/steff393/wbec/blob/09cb64881b4b0e7c92ed133b2b86eb700515b0db/data/log.js#L44
+
 ### Web Interface 3
 Vielen Dank an [AMiketta](https://github.com/AMiketta/)  
 ![web3](https://i.ibb.co/3sg0YdL/wbec-web3.png)
