@@ -3,7 +3,7 @@ Ab wbec Version 1.5.5 ist die Home Assistant Auto-Discovery umgesetzt. wbec send
 Zunächst noch als experimentelle Version, da die Schnittstelle zu HA sich ändern kann.
 
 ### Einrichtung
-Die einfache Einrichtung ist hier beschrieben: [Issue #81](https://github.com/steff393/wbec/pull/81)
+Die einfache Einrichtung ist hier beschrieben: [Issue #81](https://github.com/steff393/wbec/pull/81) --> obsolet seit wbec Version 1.5.5
 
 ### Übergabe von Werten aus Home Assistant an wbec (vielen Dank an Fabian!)
 Voraussetzung ist, dass man in Home Assistant seine aktuelle Gesamtleistung (Summe aus Verbrauch + PV-Generierung) angezeigt bekommt. Home Assistant bringt hier out of the box die Integration für etliche Wechselrichter und Smartmeter mit. Mit meinem Discovergy-Smartmeter ging das z.B. ganz einfach.
